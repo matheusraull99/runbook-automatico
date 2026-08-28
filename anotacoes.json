@@ -1,0 +1,8 @@
+{
+  "robo_nfe_download": {
+    "excecoes": {
+      "CertificadoVencido": "Certificado A1 vencido ou movido. Renovar com o contador, atualizar NFE_CERTIFICADO e so entao rodar de novo."
+    },
+    "depende_de": []
+  }
+}
